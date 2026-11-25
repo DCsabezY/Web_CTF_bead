@@ -1,0 +1,2 @@
+User-agent: *
+Disallow: /titkos/flag.txt

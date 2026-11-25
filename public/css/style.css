@@ -1,0 +1,273 @@
+/* CTF mini-platform – közös stíluslap (minden oldal betölti) */
+
+/* A színek egy helyen vannak, a többi szabály ezekre hivatkozik. */
+:root {
+  --ctf-hatter: #0d1117;
+  --ctf-kartya: #161b22;
+  --ctf-keret: #30363d;
+  --ctf-zold: #3fb950;
+  --ctf-zold-vilagos: #56d364;
+  --ctf-piros: #f85149;
+  --ctf-szoveg: #e6edf3;
+}
+
+/* ---------- Alap ---------- */
+body {
+  background-color: var(--ctf-hatter);
+  color: var(--ctf-szoveg);
+}
+
+/* ---------- Menü ---------- */
+.navbar {
+  background-color: var(--ctf-kartya);
+  border-bottom: 2px solid var(--ctf-zold);
+}
+
+.navbar-brand {
+  font-family: "Courier New", monospace;
+  font-weight: bold;
+  color: var(--ctf-zold) !important;
+}
+
+.navbar .nav-link {
+  color: var(--ctf-szoveg);
+}
+
+/* Az aktuális oldal és a fölé vitt egér zöld, aláhúzással */
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: var(--ctf-zold);
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+/* ---------- Linkek ---------- */
+a {
+  color: var(--ctf-zold);
+}
+
+a:hover {
+  color: var(--ctf-zold-vilagos);
+}
+
+/* ---------- Kártyák ---------- */
+.ctf-kartya {
+  background-color: var(--ctf-kartya);
+  border: 1px solid var(--ctf-keret);
+  border-radius: 8px;
+}
+
+/* ---------- Űrlapelemek ---------- */
+.form-control {
+  background-color: var(--ctf-hatter);
+  border-color: var(--ctf-keret);
+  color: var(--ctf-szoveg);
+}
+
+.form-control:focus {
+  background-color: var(--ctf-hatter);
+  border-color: var(--ctf-zold);
+  box-shadow: 0 0 0 0.2rem rgba(63, 185, 80, 0.25);
+  color: var(--ctf-szoveg);
+}
+
+.form-check-input:checked {
+  background-color: var(--ctf-zold);
+  border-color: var(--ctf-zold);
+}
+
+/* Radio- és checkboxcsoportok kerete: alapból átlátszó, hibánál piros lesz */
+.mezocsoport {
+  border: 2px solid transparent;
+  border-radius: 6px;
+  padding: 0.5rem 0.75rem;
+}
+
+.mezocsoport legend {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+/* ---------- Gombok ---------- */
+.btn-ctf {
+  background-color: var(--ctf-zold);
+  color: var(--ctf-hatter);
+  font-weight: bold;
+  border: none;
+}
+
+.btn-ctf:hover {
+  background-color: var(--ctf-zold-vilagos);
+  color: var(--ctf-hatter);
+}
+
+.btn-ctf:disabled {
+  background-color: var(--ctf-keret);
+  color: var(--ctf-szoveg);
+}
+
+/* ---------- Főoldal ---------- */
+.kiemelt {
+  color: var(--ctf-zold);
+  font-family: "Courier New", monospace;
+}
+
+.hero-kep {
+  max-height: 340px;
+}
+
+.stat-szam {
+  font-family: "Courier New", monospace;
+  font-size: 2rem;
+  font-weight: bold;
+  color: var(--ctf-zold);
+  overflow-wrap: anywhere;
+}
+
+/* A lépések sorszáma zöld körben */
+.lepes-szam {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  background-color: var(--ctf-zold);
+  color: var(--ctf-hatter);
+  font-weight: bold;
+}
+
+/* ---------- Szabályzat: listák ---------- */
+.szabalyok li,
+.kategoriak li {
+  margin-bottom: 0.6rem;
+}
+
+/* A számozott lista sorszámai zöldek és félkövérek */
+.szabalyok li::marker {
+  color: var(--ctf-zold);
+  font-weight: bold;
+}
+
+/* A pontozott lista jelei négyzetek */
+.kategoriak {
+  list-style-type: square;
+}
+
+.kategoriak li::marker {
+  color: var(--ctf-zold);
+}
+
+/* ---------- Feladatkártyák ---------- */
+.feladat-kartya {
+  transition: border-color 0.3s;
+}
+
+/* A hosszú base64-szöveg ne lógjon ki a kártyából */
+.feladat-kartya .card-text {
+  overflow-wrap: anywhere;
+}
+
+.feladat-kartya.megoldott {
+  border-color: var(--ctf-zold);
+}
+
+.pont {
+  font-family: "Courier New", monospace;
+  font-weight: bold;
+  color: var(--ctf-zold);
+}
+
+.flag-input {
+  font-family: "Courier New", monospace;
+}
+
+.visszajelzes {
+  min-height: 1.3rem;
+}
+
+.visszajelzes.helyes {
+  color: var(--ctf-zold);
+  font-size: 0.875rem;
+}
+
+/* Helyes flag: zöld fénygyűrű kétszer kifut a kártya széléről */
+@keyframes villanas {
+  from { box-shadow: 0 0 0 0 rgba(63, 185, 80, 0.8); }
+  to   { box-shadow: 0 0 0 18px rgba(63, 185, 80, 0); }
+}
+
+.villan {
+  animation: villanas 0.8s ease-out 2;
+}
+
+/* Hibás flag: a kártya oldalra megrázkódik */
+@keyframes rezges {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-8px); }
+  40%, 80% { transform: translateX(8px); }
+}
+
+.rezeg {
+  animation: rezges 0.4s;
+}
+
+/* ---------- Eredménytábla ---------- */
+/* A Bootstrap táblázat saját CSS-változóit írjuk felül a téma színeire. */
+.ctf-tabla {
+  --bs-table-bg: var(--ctf-kartya);
+  --bs-table-color: var(--ctf-szoveg);
+  --bs-table-border-color: var(--ctf-keret);
+  --bs-table-hover-bg: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--ctf-keret);
+}
+
+.ctf-tabla thead th {
+  background-color: var(--ctf-hatter);
+  color: var(--ctf-zold);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 2px solid var(--ctf-zold);
+}
+
+.ctf-tabla .helyezes {
+  width: 4rem;
+  font-weight: bold;
+}
+
+/* A csapatszín kis köre a név előtt */
+.csapatszin-pont {
+  display: inline-block;
+  width: 0.9rem;
+  height: 0.9rem;
+  margin-right: 0.5rem;
+  border-radius: 50%;
+  border: 1px solid var(--ctf-keret);
+  vertical-align: middle;
+}
+
+/* A saját csapat sora zöldes háttérrel és félkövéren */
+.sajat-csapat > td {
+  --bs-table-bg-state: rgba(63, 185, 80, 0.15);
+  font-weight: bold;
+}
+
+/* ---------- Űrlap-ellenőrzés ---------- */
+/* Ezeket az osztályokat a jQuery teszi rá a hibás mezőre és a hibaüzenetre. */
+.hibas {
+  border: 2px solid var(--ctf-piros) !important;
+}
+
+.hibauzenet {
+  color: var(--ctf-piros);
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}
+
+/* A csoportok (radio, checkbox) hibaüzenete a csoport alsó margója helyett
+   közvetlenül a csoport alá kerüljön, ne a következő csoport fölé. */
+.mezocsoport + .hibauzenet {
+  margin-top: -0.75rem;
+  margin-bottom: 1rem;
+}

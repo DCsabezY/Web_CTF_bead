@@ -1,0 +1,3 @@
+Megtaláltad! A robots.txt nem véd semmit, csak elárulja, hol érdemes keresni.
+
+CTF{a_robotok_mindent_elarulnak}

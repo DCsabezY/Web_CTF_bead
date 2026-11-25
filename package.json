@@ -1,0 +1,26 @@
+{
+  "name": "web_ctf_bead",
+  "version": "1.0.0",
+  "description": "CTF mini-platform – Web Technologies 1 beadandó",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "demo": "node -e \"require('fs').copyFileSync('data/demo-teams.json', 'data/teams.json'); console.log('Bemutató-adatok betöltve (data/teams.json felülírva).')\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DCsabezY/Web_CTF_bead.git"
+  },
+  "keywords": [],
+  "author": "Deák Csaba",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/DCsabezY/Web_CTF_bead/issues"
+  },
+  "homepage": "https://github.com/DCsabezY/Web_CTF_bead#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

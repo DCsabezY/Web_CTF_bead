@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-label="Terminálablak egy zászlóval">
+  <!-- Terminálablak -->
+  <rect x="10" y="10" width="460" height="300" rx="12" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <rect x="10" y="10" width="460" height="36" rx="12" fill="#21262d"/>
+  <rect x="10" y="34" width="460" height="12" fill="#21262d"/>
+  <circle cx="34" cy="28" r="6" fill="#f85149"/>
+  <circle cx="54" cy="28" r="6" fill="#d29922"/>
+  <circle cx="74" cy="28" r="6" fill="#3fb950"/>
+  <text x="240" y="33" fill="#8b949e" font-family="Courier New, monospace" font-size="13" text-anchor="middle">flagvadasz@ctf: ~</text>
+
+  <!-- Parancssor -->
+  <g font-family="Courier New, monospace" font-size="16">
+    <text x="32" y="82" fill="#3fb950">$ <tspan fill="#e6edf3">cat robots.txt</tspan></text>
+    <text x="32" y="108" fill="#8b949e">Disallow: /titkos/</text>
+    <text x="32" y="142" fill="#3fb950">$ <tspan fill="#e6edf3">echo Q1RGe30= | base64 -d</tspan></text>
+    <text x="32" y="168" fill="#8b949e">CTF{}</text>
+    <text x="32" y="202" fill="#3fb950">$ <tspan fill="#e6edf3">./submit --flag</tspan></text>
+    <text x="32" y="228" fill="#3fb950">[+] Helyes flag! +100 pont</text>
+    <rect x="32" y="248" width="10" height="18" fill="#3fb950"/>
+  </g>
+
+  <!-- Zászló -->
+  <line x1="392" y1="140" x2="392" y2="282" stroke="#e6edf3" stroke-width="5" stroke-linecap="round"/>
+  <path d="M395 142 L452 160 L395 180 Z" fill="#3fb950"/>
+</svg>

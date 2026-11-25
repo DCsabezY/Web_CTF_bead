@@ -1,0 +1,12 @@
+# Függőségek: az npm install a package-lock.json alapján újra letölti őket
+node_modules/
+
+# Futás közben keletkező csapatadatok: a szerver hozza létre az első regisztrációkor
+data/teams.json
+data/*.tmp
+
+# Helyi beállítások, titkok
+.env
+
+# Naplófájlok
+*.log
