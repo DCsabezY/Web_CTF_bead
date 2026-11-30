@@ -1,12 +1,12 @@
 {
   "name": "web_ctf_bead",
   "version": "1.0.0",
-  "description": "CTF mini-platform – Web Technologies 1 beadandó",
+  "description": "CTF mini-platform – Web Technologies 1 assignment",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
     "dev": "node --watch server.js",
-    "demo": "node -e \"require('fs').copyFileSync('data/demo-teams.json', 'data/teams.json'); console.log('Bemutató-adatok betöltve (data/teams.json felülírva).')\""
+    "demo": "node -e \"require('fs').copyFileSync('data/demo-teams.json', 'data/teams.json'); console.log('Demo data loaded (data/teams.json overwritten).')\""
   },
   "repository": {
     "type": "git",

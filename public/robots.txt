@@ -1,2 +1,2 @@
 User-agent: *
-Disallow: /titkos/flag.txt
+Disallow: /secret/flag.txt

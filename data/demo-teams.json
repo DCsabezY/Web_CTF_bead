@@ -3,57 +3,98 @@
     "name": "Bitbetyárok",
     "bio": "Miskolci mérnökinformatikusok, akik a hétvégéket CTF-ekkel töltik.",
     "color": "#ff7b72",
-    "level": "halado",
-    "categories": ["Kódolás", "Kriptográfia", "Felderítés"],
+    "level": "advanced",
+    "categories": [
+      "Coding",
+      "Cryptography",
+      "Recon"
+    ],
     "registered": "2026-11-16T08:05:00.000Z",
     "solved": [
-      { "id": 1, "time": "2026-11-16T08:20:00.000Z" },
-      { "id": 2, "time": "2026-11-16T08:41:00.000Z" },
-      { "id": 4, "time": "2026-11-16T09:12:00.000Z" }
+      {
+        "id": 1,
+        "time": "2026-11-16T08:20:00.000Z"
+      },
+      {
+        "id": 2,
+        "time": "2026-11-16T08:41:00.000Z"
+      },
+      {
+        "id": 4,
+        "time": "2026-11-16T09:12:00.000Z"
+      }
     ]
   },
   {
     "name": "NullPointerek",
     "bio": "Három Java-fejlesztő, akik most a webes sebezhetőségekkel ismerkednek.",
     "color": "#79c0ff",
-    "level": "halado",
-    "categories": ["Web", "Felderítés"],
+    "level": "advanced",
+    "categories": [
+      "Web",
+      "Recon"
+    ],
     "registered": "2026-11-16T08:10:00.000Z",
     "solved": [
-      { "id": 3, "time": "2026-11-16T08:30:00.000Z" },
-      { "id": 1, "time": "2026-11-16T08:52:00.000Z" },
-      { "id": 4, "time": "2026-11-16T09:25:00.000Z" }
+      {
+        "id": 3,
+        "time": "2026-11-16T08:30:00.000Z"
+      },
+      {
+        "id": 1,
+        "time": "2026-11-16T08:52:00.000Z"
+      },
+      {
+        "id": 4,
+        "time": "2026-11-16T09:25:00.000Z"
+      }
     ]
   },
   {
     "name": "Kávé és Shell",
     "bio": "Koffeinnel működő csapat, az első CTF-ünk.",
     "color": "#d2a8ff",
-    "level": "kezdo",
-    "categories": ["Kódolás", "Kriptográfia"],
+    "level": "beginner",
+    "categories": [
+      "Coding",
+      "Cryptography"
+    ],
     "registered": "2026-11-16T08:15:00.000Z",
     "solved": [
-      { "id": 1, "time": "2026-11-16T08:35:00.000Z" },
-      { "id": 2, "time": "2026-11-16T09:05:00.000Z" }
+      {
+        "id": 1,
+        "time": "2026-11-16T08:35:00.000Z"
+      },
+      {
+        "id": 2,
+        "time": "2026-11-16T09:05:00.000Z"
+      }
     ]
   },
   {
     "name": "Csiga Csapat",
     "bio": "Lassan, de biztosan haladunk a flagek felé.",
     "color": "#ffa657",
-    "level": "kezdo",
-    "categories": ["Kódolás"],
+    "level": "beginner",
+    "categories": [
+      "Coding"
+    ],
     "registered": "2026-11-16T08:25:00.000Z",
     "solved": [
-      { "id": 1, "time": "2026-11-16T09:40:00.000Z" }
+      {
+        "id": 1,
+        "time": "2026-11-16T09:40:00.000Z"
+      }
     ]
   },
   {
     "name": "Újoncok",
     "bio": "Most regisztráltunk, még csak ismerkedünk a feladatokkal.",
     "color": "#56d4dd",
-    "level": "kezdo",
-    "categories": ["Web"],
+    "level": "beginner",
+    "categories": [
+      "Web"
+    ],
     "registered": "2026-11-16T09:50:00.000Z",
     "solved": []
   }

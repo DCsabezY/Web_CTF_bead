@@ -1,51 +1,51 @@
-# Flagvadász CTF
+# Flag Hunter CTF
 
-Kezdőknek szóló Capture the Flag platform. A Web Technologies 1 tárgy beadandója (Miskolci Egyetem, 2026 ősz).
+A Capture the Flag platform for beginners. Assignment for the Web Technologies 1 course (University of Miskolc, autumn 2026).
 
-A csapatok regisztrálnak, megoldják a feladatokat, és a megtalált `CTF{...}` flageket beküldik. A helyes flag pontot ér, az állást az eredménytábla mutatja. A flageket csak a szerver ellenőrzi, és csak SHA-256 hash-ként tárolja.
+Teams register, solve challenges and submit the `CTF{...}` flags they find. A correct flag earns points, and the scoreboard shows the standings. Flags are checked only by the server, and stored only as SHA-256 hashes.
 
-## Technológiák
+## Technologies
 
-HTML, CSS, Bootstrap 5.3, JavaScript és jQuery 3.7 a frontendhez; Node.js és Express a backendhez. Adatbázis nincs, az adatok JSON-fájlokban vannak.
+HTML, CSS, Bootstrap 5.3, JavaScript and jQuery 3.7 for the frontend; Node.js and Express for the backend. There is no database, the data is kept in JSON files.
 
-## Futtatás
+## Running
 
-Node.js kell hozzá (a fejlesztés a 26-os verzióval történt).
+Node.js is required (development was done with version 26).
 
 ```
 npm install
 npm start
 ```
 
-Ezután a http://localhost:3000 címen érhető el.
+Then open http://localhost:3000.
 
-| Parancs | Mire való |
+| Command | Purpose |
 | --- | --- |
-| `npm run dev` | fejlesztéshez: a szerver minden mentéskor újraindul |
-| `npm run demo` | betölt öt bemutató-csapatot (felülírja a `data/teams.json`-t) |
+| `npm run dev` | for development: the server restarts on every save |
+| `npm run demo` | loads five demo teams (overwrites `data/teams.json`) |
 
-## Oldalak
+## Pages
 
-- **Főoldal:** bemutatkozás, élő statisztika
-- **Feladatok:** feladatkártyák és flagbeküldés; belépés meglévő csapattal
-- **Eredménytábla:** pontszám szerint rendezve, holtversenynél a korábbi megoldás nyer
-- **Regisztráció:** csapatregisztráció kliens- és szerveroldali ellenőrzéssel
-- **Szabályzat:** szabályok és kategóriák
+- **Home:** introduction, live statistics
+- **Challenges:** challenge cards and flag submission; log in with an existing team
+- **Scoreboard:** sorted by score, on a tie the earlier solve wins
+- **Register:** team registration with client- and server-side validation
+- **Rules:** the rules and the categories
 
 ## API
 
-| Végpont | Leírás |
+| Endpoint | Description |
 | --- | --- |
-| `GET /api/challenges` | a feladatok listája (a flag hash-e nélkül) |
-| `POST /api/submit` | flag beküldése |
-| `POST /api/register` | csapatregisztráció |
-| `GET /api/scoreboard` | eredménytábla |
-| `GET /api/teams/:name` | létezik-e a csapat (belépéshez) |
+| `GET /api/challenges` | the list of challenges (without the flag hash) |
+| `POST /api/submit` | submit a flag |
+| `POST /api/register` | team registration |
+| `GET /api/scoreboard` | scoreboard |
+| `GET /api/teams/:name` | does the team exist (used for logging in) |
 
-## Dokumentáció
+## Documentation
 
-[docs/dokumentacio.pdf](docs/dokumentacio.pdf)
+[docs/documentation.pdf](docs/documentation.pdf)
 
-## Szerző
+## Author
 
 Deák Csaba (ILQ2OX)

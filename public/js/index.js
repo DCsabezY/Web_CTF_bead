@@ -1,22 +1,22 @@
-// Főoldal: üdvözlés a regisztrált csapatnak és élő statisztika az API-ból.
+// Home page: greeting for a registered team and live statistics from the API.
 
-const csapat = localStorage.getItem("csapatnev");
+const team = localStorage.getItem("teamName");
 
 $(function () {
-  // Ha már van csapat, a regisztráció helyett üdvözöljük.
-  if (csapat) {
-    $("#udvozles").text("Üdv újra, " + csapat + "! Folytasd a feladatokkal.").removeClass("d-none");
-    $("#regisztracio-gomb").hide();
+  // If there is already a team, we greet it instead of showing the registration button.
+  if (team) {
+    $("#greeting").text("Welcome back, " + team + "! Continue with the challenges.").removeClass("d-none");
+    $("#register-button").hide();
   }
 
-  // A statisztikát az eredménytábla végpontjából számoljuk.
-  // Ha a szerver nem érhető el, a "–" jelek maradnak.
-  $.getJSON(API_BASE + "/api/scoreboard").done(function (adat) {
-    $("#stat-csapatok").text(adat.teams.length);
-    $("#stat-feladatok").text(adat.total);
+  // The statistics are calculated from the scoreboard endpoint.
+  // If the server is not reachable, the "–" signs stay.
+  $.getJSON(API_BASE + "/api/scoreboard").done(function (data) {
+    $("#stat-teams").text(data.teams.length);
+    $("#stat-challenges").text(data.total);
 
-    // A lista már rendezett, így az első pontot szerzett csapat vezet.
-    const vezeto = adat.teams.find((t) => t.points > 0);
-    $("#stat-vezeto").text(vezeto ? vezeto.name : "még senki");
+    // The list is already sorted, so the first team with points is the leader.
+    const leader = data.teams.find((t) => t.points > 0);
+    $("#stat-leader").text(leader ? leader.name : "nobody yet");
   });
 });

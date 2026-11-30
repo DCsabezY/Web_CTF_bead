@@ -1,34 +1,34 @@
 [
   {
     "id": 1,
-    "title": "Nem minden titkosítás",
-    "category": "Kódolás",
+    "title": "Encoding is not encryption",
+    "category": "Coding",
     "points": 100,
-    "description": "Ezt az üzenetet találtuk egy szerveren: Q1RGe2I0c2U2NF9uZW1fdGl0a29zaXRhc30= – vajon tényleg titkos?",
-    "flagHash": "99cdff90a9f1f4d1c34b5f57d6c5daf591e13014a47fc5649d7d22c86c50c9e6"
+    "description": "We found this message on a server: Q1RGe2I0c2U2NF9pc19ub3RfZW5jcnlwdGlvbn0= – is it really secret?",
+    "flagHash": "8a93231069a1fbbf4d23411fd357c9d1ebc476a8c50c88a95b5b97bbe5452def"
   },
   {
     "id": 2,
-    "title": "Julius üzenete",
-    "category": "Kriptográfia",
+    "title": "Message from Julius",
+    "category": "Cryptography",
     "points": 150,
-    "description": "Egy római hadvezér hármat lépett az ábécében: FWI{mxolxv_pdu_wxgwd}",
-    "flagHash": "32d739f51cc8bc446133447782de05458e6d253731c93eec59468f15c6ffb405"
+    "description": "A Roman general shifted the alphabet by three: FWI{mxolxv_nqhz_lw_douhdgb}",
+    "flagHash": "cbb1c5781a307558ea6a06cf1f6e1b363c8b6ba13c42df4026dfc88104b23e61"
   },
   {
     "id": 3,
-    "title": "Ami a felszín alatt van",
+    "title": "Beneath the surface",
     "category": "Web",
     "points": 150,
-    "description": "Ez az oldal többet tud, mint amennyit mutat. Nézz a színfalak mögé!",
-    "flagHash": "9593a2ac732aba2662241aa0ea93dc00c01ce8156f713488d2ddcadf63d26236"
+    "description": "This page knows more than it shows. Look behind the scenes!",
+    "flagHash": "68d8cb779b975438284f567920c48320caa8f966704b2680501c9b9e19f259b3"
   },
   {
     "id": 4,
-    "title": "Robotoknak belépni tilos",
-    "category": "Felderítés",
+    "title": "No entry for robots",
+    "category": "Recon",
     "points": 200,
-    "description": "A keresőrobotoknak megmondjuk, hova ne nézzenek. Neked is elárultuk?",
-    "flagHash": "54c3bd723ef6f2c20598faf557bc5ec117d9b08b1c780a6f01864d3201a66650"
+    "description": "We tell search robots where not to look. Did we tell you too?",
+    "flagHash": "cf666fb3a5fe2826eb0aeb865be0ef08ea603a7cfdf0400021bd8eb8375ba489"
   }
 ]
